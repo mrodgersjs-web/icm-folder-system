@@ -51,45 +51,56 @@ anything else.
 
 You never edit it. That is the point of it.
 
-## Step 4. Hand it to your AI
+## Step 4. Give your AI 2 text files
 
-This is the only step that changes depending on which door you are using.
+You are handing your AI 2 files. That is the whole step.
+
+The 2 files are `CLAUDE.md` and `Context.md`. Both are in the folder you set up
+in step 1.
+
+How you hand over those 2 files depends on which door you are using.
 
 ### Door 1. A chat in your browser
 
 ChatGPT, Claude, Gemini, any of them.
 
-1. Open `CLAUDE.md`. Select all, copy.
-2. Start a new chat. Paste it in.
-3. Open `Context.md`. Select all, copy. Paste that into the same chat.
-4. Send this line:
+**4a. Hand `CLAUDE.md` to your AI.**
+Open the file called `CLAUDE.md`. Select all the text inside. Copy the text.
+Start a new chat with your AI, paste the text in, and send.
 
-       That is my map and my desk. Ask me what I need done, then work only inside the folder my desk file points to.
+**4b. Hand `Context.md` to your AI.**
+Open the file called `Context.md`. Select all the text inside. Copy the text.
+Paste the text into that same chat and send.
 
-That is the whole setup. The chat now knows where your work lives and what you
-are in the middle of.
+**4c. Tell your AI what those 2 files are.**
+Type this sentence into the same chat and send:
 
-Keep that chat open while you work the job. When you finish, update `Context.md`
-on your computer, so the next chat starts out correct instead of starting out
-lost.
+    That is my map and my desk. Ask me what I need done, then work only inside the folder my desk file points to.
 
-**Faster, if your chat has Projects.** Make a project. Upload `CLAUDE.md` and
-`Context.md` to it 1 time. Now every new chat inside that project already
-knows. Re-upload `Context.md` whenever it changes.
+Your chat now knows where your work lives and what you are in the middle of.
 
-### Door 2. An AI that opens your files
+Stay in that same chat while you work the job. When you finish the job, go back
+and update `Context.md` on your computer. That way your next chat starts out
+correct instead of starting out lost.
+
+**Faster, if your AI has Projects.** Make a project. Upload `CLAUDE.md` and
+`Context.md` into that project 1 time. Now every new chat inside that project
+already knows both files. Upload `Context.md` again whenever you change
+`Context.md`.
+
+### Door 2. An AI that opens your files itself
 
 Claude Code, or anything else that works inside a folder.
 
-Open it in the folder you set up in step 1, then type this as your first
-message:
+You do not copy anything. You point the tool at the folder from step 1, then
+type this sentence as your first message:
 
     Read CLAUDE.md, then do what it says.
 
-It opens the map, the map sends it to the desk, and the desk tells it where the
-work is.
+Your AI opens `CLAUDE.md`, `CLAUDE.md` sends your AI to `Context.md`, and
+`Context.md` says where the work lives.
 
-## Step 5. Do 1 real job through it
+## Step 5. Run 1 real job through the folder
 
 Pick something on your list today. A proposal, a follow-up, a service page.
 
@@ -110,7 +121,8 @@ in this system is just folders.
 
 Somebody asked me this in the community, so it goes in the kit.
 
-Short answer: yes, it handles it. And it is not the AI doing that part.
+Short answer: yes, the folder handles client switching. And the AI is not the
+part doing the work.
 
 Your AI does not remember anything between chats. It starts empty every single
 time. That sounds like the problem until you start using it in your favor.
@@ -131,17 +143,17 @@ Skip it and the thread IS lost, and the AI did not lose it. You did.
 
 That 1 line is the whole habit. Everything else is folders.
 
-## How to tell it is actually working
+## How to tell the folder system is working
 
-Open a brand new chat. Cold, no history. Hand it the folder, or paste the 2
-files the way you did in step 4.
+Open a brand new chat. Cold, no history. Give that chat the folder, or paste the
+2 files the way you did in step 4.
 
-Then ask it where your busiest client stands right now.
+Then ask that chat where your busiest client stands right now.
 
-If it finds the answer in about 2 moves, your filing is good.
+If that chat finds the answer in about 2 moves, your filing is good.
 
-If it has to ask you something your folder should already answer, that is not a
-dumb AI. That is a hole in your files, and it just showed you exactly where the
+If that chat has to ask you something your folder should already answer, that is
+not a dumb AI. That is a hole in your files, and it just showed you exactly where the
 hole is.
 
 Run that test once a month. It takes 2 minutes.
