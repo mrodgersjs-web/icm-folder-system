@@ -3,13 +3,13 @@
 20 minutes, start to finish. Nothing to install. If you can make a folder on
 your desktop, you can do all of this.
 
+Read `00-START-HERE.md` first if you have not. It tells you in 2 minutes whether
+you are ready for this page.
+
 ## Step 1. Put the folder somewhere you will see it
 
-If you used **Use this template** on GitHub, download your new copy and put it
-on your Desktop, or into your Documents. If you grabbed the zip instead, unzip
-it and drag the `business` folder to the same place.
-
-Anywhere you already look every day.
+Unzip this kit. Drag the `business` folder onto your Desktop, or into your
+Documents. Anywhere you already look every day.
 
 Rename it to your company name if you want. Nothing breaks.
 
@@ -28,28 +28,57 @@ Delete the examples as you go. Save the file.
 
 ## Step 3. Leave CLAUDE.md alone
 
-`CLAUDE.md` is 11 lines and it is already correct. It is the map that sends
-your agent to Context.md before it does anything.
+`CLAUDE.md` is 11 lines and it is already correct. It is written for the AI, not
+for you. It is the map that sends your assistant to Context.md before it does
+anything else.
 
 You never edit it. That is the point of it.
 
-## Step 4. Point your agent at the folder
+## Step 4. Hand it to your AI
 
-Open your AI assistant in that folder, then type this as your first message:
+This is the only step that changes depending on which door you are using.
+
+### Door 1. A chat in your browser
+
+ChatGPT, Claude, Gemini, any of them.
+
+1. Open `CLAUDE.md`. Select all, copy.
+2. Start a new chat. Paste it in.
+3. Open `Context.md`. Select all, copy. Paste that into the same chat.
+4. Send this line:
+
+       That is my map and my desk. Ask me what I need done, then work only inside the folder my desk file points to.
+
+That is the whole setup. The chat now knows where your work lives and what you
+are in the middle of.
+
+Keep that chat open while you work the job. When you finish, update `Context.md`
+on your computer, so the next chat starts out correct instead of starting out
+lost.
+
+**Faster, if your chat has Projects.** Make a project. Upload `CLAUDE.md` and
+`Context.md` to it 1 time. Now every new chat inside that project already
+knows. Re-upload `Context.md` whenever it changes.
+
+### Door 2. An AI that opens your files
+
+Claude Code, or anything else that works inside a folder.
+
+Open it in the `business` folder, then type this as your first message:
 
     Read CLAUDE.md, then do what it says.
 
-That is the whole setup. It will open the map, the map sends it to the desk,
-and the desk tells it where the work is.
+It opens the map, the map sends it to the desk, and the desk tells it where the
+work is.
 
 ## Step 5. Do 1 real job through it
 
 Pick something on your list today. A proposal, a follow-up, a service page.
 
-Put the files for it in the right folder under `ops/`, write those 4 answers
-in Context.md, and run the job.
+Put the files for it in the right folder under `ops/`, write those 4 answers in
+`Context.md`, and run the job.
 
-When you finish, update Context.md. That is the entire habit. Everything else
+When you finish, update `Context.md`. That is the entire habit. Everything else
 in this system is just folders.
 
 ## The 4 folders, in plain English
@@ -58,6 +87,46 @@ in this system is just folders.
 - `ops/offers/` What you sell. Pricing, promises, the words you use.
 - `ops/sops/` How the work gets done. Written once, reused forever.
 - `ops/archive/` Finished and dead. Out of the way, still readable.
+
+## What if I switch clients halfway through?
+
+Somebody asked me this in the community, so it goes in the kit.
+
+Short answer: yes, it handles it. And it is not the AI doing that part.
+
+Your AI does not remember anything between chats. It starts empty every single
+time. That sounds like the problem until you start using it in your favor.
+
+Every client has their own folder and their own `Context.md`. That file is where
+client 1 stands. Not in the chat. Not in your head. In the file.
+
+So switching looks like this:
+
+1. Before you leave client 1, write 1 line in their `Context.md`. Where you got
+   to, and what happens next.
+2. Go work client 2. Different folder, different desk file.
+3. Come back to client 1 and hand the AI that folder again. It picks up from
+   what the file says, not from what the chat remembers.
+
+Here is the honest part. It only works if you write the line before you switch.
+Skip it and the thread IS lost, and the AI did not lose it. You did.
+
+That 1 line is the whole habit. Everything else is folders.
+
+## How to tell it is actually working
+
+Open a brand new chat. Cold, no history. Hand it the folder, or paste the 2
+files the way you did in step 4.
+
+Then ask it where your busiest client stands right now.
+
+If it finds the answer in about 2 moves, your filing is good.
+
+If it has to ask you something your folder should already answer, that is not a
+dumb AI. That is a hole in your files, and it just showed you exactly where the
+hole is.
+
+Run that test once a month. It takes 2 minutes.
 
 ## If something feels wrong
 
@@ -73,6 +142,11 @@ You will not outgrow the shape. You add a folder.
 When 1 area gets big enough to need its own desk, give it its own Context.md
 and let the parent file point at it. That is the entire migration, and it
 takes about a minute.
+
+## Stuck?
+
+Come ask me. I am in there every day and it costs nothing:
+`https://skool.com/buildmarketclose/about`
 
 Semper Fi,
 Ryan "RyMac" McKinney
