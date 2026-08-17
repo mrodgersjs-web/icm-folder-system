@@ -20,7 +20,7 @@ Rather not use GitHub? Download the zip instead: **[filesnfolders.com](https://f
 Then open `00-START-HERE.md`. It takes 2 minutes and tells you what you need
 before you begin, and which of the 2 ways to use this is yours.
 
-`SETUP.md` is next. It is 20 minutes, start to finish, and there is nothing
+`01-SETUP.md` is next. It is 20 minutes, start to finish, and there is nothing
 to install.
 
 ---
@@ -28,11 +28,11 @@ to install.
 ## What is in here
 
 ```
-00-START-HERE.md   open this one first. 2 minutes
-CLAUDE.md          the map. 11 lines. your agent reads this first, always
-Context.md         the desk. what you are working on right now
-SETUP.md           the 20 minute setup sheet
-TEARDOWN.md        how to check what you are already paying for
+00-START-HERE.md   YOU. open this one first. 2 minutes
+01-SETUP.md        YOU. the 20 minute setup sheet
+CLAUDE.md          YOUR AI. the map. never edit it
+Context.md         BOTH. you write it, your AI reads it
+TEARDOWN.md        YOU, later. how to check what you are already paying for
 ops/
   clients/         1 folder per client, each with its own desk
   offers/          what you sell, in your own words
