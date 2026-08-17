@@ -8,10 +8,27 @@ you are ready for this page.
 
 ## Step 1. Put the folder somewhere you will see it
 
-Unzip this kit. Drag the `business` folder onto your Desktop, or into your
-Documents. Anywhere you already look every day.
+You got here 1 of 2 ways. Find the one that happened to you, do those 3 lines,
+then go to step 2.
 
-Rename it to your company name if you want. Nothing breaks.
+**If you downloaded the zip from my email:**
+
+1. Double-click the zip to open it.
+2. Drag the `business` folder onto your Desktop, or into your Documents.
+   Anywhere you already look every day.
+3. Rename it to your company name if you want. Nothing breaks.
+
+**If you clicked "Use this template" on GitHub:**
+
+1. On your new page, click the green **Code** button, then **Download ZIP**.
+2. Open that zip and drag the folder inside it onto your Desktop, or into your
+   Documents. Anywhere you already look every day.
+3. Rename it to your company name if you want. Nothing breaks.
+
+There is no folder called `business` on this route. Your repo IS that folder,
+so whatever you named it is the right folder.
+
+Either way, you now have 1 folder you can see. That is all step 1 was for.
 
 ## Step 2. Open Context.md and fill in 4 answers
 
@@ -64,7 +81,8 @@ knows. Re-upload `Context.md` whenever it changes.
 
 Claude Code, or anything else that works inside a folder.
 
-Open it in the `business` folder, then type this as your first message:
+Open it in the folder you set up in step 1, then type this as your first
+message:
 
     Read CLAUDE.md, then do what it says.
 
