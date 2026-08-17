@@ -32,8 +32,9 @@ You already have everything you need. Nothing else to buy, nothing to install.
 
 Your AI has a desk. The desk has a size.
 
-Anything not on that desk, it cannot see. And it will not tell you it cannot see
-it. It just answers anyway, and it sounds exactly as sure as when it is right.
+Anything not on that desk, your AI cannot see. And your AI will not warn you.
+Your AI just answers anyway, and sounds exactly as sure as when the answer is
+right.
 
 So the fix is not a smarter AI. The fix is deciding what sits on the desk.
 
