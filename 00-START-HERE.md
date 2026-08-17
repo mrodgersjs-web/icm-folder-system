@@ -5,6 +5,34 @@ Open this one first. It takes 2 minutes.
 This is a filing system for your business. A few short text files and 4 folders.
 Nothing installs. Nothing runs. Every file in here opens in Notepad.
 
+## What you are about to see and do
+
+### What you will SEE
+
+Some of these files are written for you. Some are written for your AI. Nobody
+tells you which, so here it is.
+
+    00-START-HERE.md   YOU. This page. 2 minutes.
+    01-SETUP.md        YOU. The 20 minute setup. Go here next.
+    CLAUDE.md          YOUR AI. Never edit it. You do not need to read it.
+    Context.md         BOTH. You write it. Your AI reads it.
+    TEARDOWN.md        YOU, later. What to cancel once this is running.
+    ops/               Your actual work. 4 folders, empty until you fill them.
+
+The 2 files with no number in front of them are the ones your AI cares about.
+That is exactly why they have no number. They are not steps.
+
+### What you will DO
+
+Four things. About 20 minutes.
+
+    1. Put the folder somewhere you will see it every day.
+    2. Answer 4 questions in Context.md.
+    3. Hand 2 files to your AI.
+    4. Run 1 real job through the folder.
+
+That is the whole job. Everything else in here is folders.
+
 ## First, an honest question
 
 Are you already using an AI chat? ChatGPT, Claude, Gemini, any of them.
@@ -63,7 +91,7 @@ Both doors read the same folder. **Pick door 1 unless you already have door 2.**
 
 ## Now go
 
-Open `SETUP.md`. It is 5 steps and about 20 minutes.
+Open `01-SETUP.md`. It is 5 steps and about 20 minutes.
 
 If you get stuck, come ask me. I am in the community every day and it costs
 nothing: `https://skool.com/buildmarketclose/about`
